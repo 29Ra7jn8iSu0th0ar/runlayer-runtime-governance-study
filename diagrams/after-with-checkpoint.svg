@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="150" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 150" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="150"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-150)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="5" y="100" width="75" height="34" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="29.7515" y="114.0" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(8%,19%,22%); stroke:none;" transform="translate(0,228) scale(1,-1)">Agent</text>
+			<path d="M 80,117 L 100,117 Z" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="100 117, 94 121, 94 113" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,56%,63%); fill-rule: evenodd;"/>
+			<rect x="103" y="95" width="100" height="44" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="126.4995" y="122.0" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(8%,19%,22%); stroke:none;" transform="translate(0,244) scale(1,-1)">MCP Plug-in</text>
+			<text x="133.3908" y="107.0" style="font-family: Helvetica; font-size: 7.2px;fill: rgb(9%,56%,63%); stroke:none;" transform="translate(0,214) scale(1,-1)">any protocol</text>
+			<path d="M 203,117 L 223,117 Z" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="223 117, 217 121, 217 113" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,56%,63%); fill-rule: evenodd;"/>
+			<rect x="226" y="90" width="130" height="54" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(5%,43%,48%); fill-rule: evenodd;"/>
+			<text x="266.4975" y="122.0" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,244) scale(1,-1)">Checkpoint</text>
+			<text x="251.3892" y="107.0" style="font-family: Helvetica; font-size: 7.2px;fill: rgb(89%,95%,96%); stroke:none;" transform="translate(0,214) scale(1,-1)">never imports MCP code</text>
+			<path d="M 260,90 L 260,55 Z" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="260 55, 254 59, 254 51" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,56%,63%); fill-rule: evenodd;"/>
+			<path d="M 320,90 L 320,55 Z" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="320 55, 314 59, 314 51" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,56%,63%); fill-rule: evenodd;"/>
+			<rect x="205" y="15" width="90" height="40" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="228.742" y="40.0" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(8%,19%,22%); stroke:none;" transform="translate(0,80) scale(1,-1)">Decisions</text>
+			<text x="231.39159999999998" y="25.0" style="font-family: Helvetica; font-size: 7.2px;fill: rgb(9%,56%,63%); stroke:none;" transform="translate(0,50) scale(1,-1)">5 outcomes</text>
+			<rect x="300" y="15" width="105" height="40" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="324.4965" y="40.0" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(8%,19%,22%); stroke:none;" transform="translate(0,80) scale(1,-1)">Record Book</text>
+			<text x="331.8936" y="25.0" style="font-family: Helvetica; font-size: 7.2px;fill: rgb(9%,56%,63%); stroke:none;" transform="translate(0,50) scale(1,-1)">tamper-proof</text>
+			<path d="M 356,117 L 376,117 Z" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="376 117, 370 121, 370 113" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,56%,63%); fill-rule: evenodd;"/>
+			<rect x="379" y="100" width="65" height="34" style="stroke: rgb(9%,56%,63%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="402.0005" y="122.0" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(8%,19%,22%); stroke:none;" transform="translate(0,244) scale(1,-1)">Tool</text>
+			<text x="397.892" y="107.0" style="font-family: Helvetica; font-size: 7.2px;fill: rgb(9%,56%,63%); stroke:none;" transform="translate(0,214) scale(1,-1)">test stub</text>
+		</g>
+	</g>
+</svg>

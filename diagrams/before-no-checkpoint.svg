@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="60" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 60" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="60"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-60)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="5" y="12" width="130" height="36" style="stroke: rgb(49%,72%,76%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(89%,95%,96%); fill-rule: evenodd;"/>
+			<text x="38.248000000000005" y="27.0" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(9%,56%,63%); stroke:none;" transform="translate(0,54) scale(1,-1)">Agent Request</text>
+			<path d="M 138,30 L 165,30 Z" style="stroke: rgb(49%,72%,76%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="165 30, 159 34, 159 26" style="stroke: rgb(49%,72%,76%); stroke-linecap: butt; stroke-width: 1; fill: rgb(49%,72%,76%); fill-rule: evenodd;"/>
+			<rect x="168" y="12" width="140" height="36" style="stroke: rgb(49%,72%,76%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(89%,95%,96%); fill-rule: evenodd;"/>
+			<text x="207.4855" y="35.0" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(9%,56%,63%); stroke:none;" transform="translate(0,70) scale(1,-1)">Plain Gateway</text>
+			<text x="217.5952" y="20.0" style="font-family: Helvetica; font-size: 7.2px;fill: rgb(49%,72%,76%); stroke:none;" transform="translate(0,40) scale(1,-1)">just forwards</text>
+			<path d="M 311,30 L 338,30 Z" style="stroke: rgb(49%,72%,76%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="338 30, 332 34, 332 26" style="stroke: rgb(49%,72%,76%); stroke-linecap: butt; stroke-width: 1; fill: rgb(49%,72%,76%); fill-rule: evenodd;"/>
+			<rect x="341" y="12" width="135" height="36" style="stroke: rgb(49%,72%,76%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(89%,95%,96%); fill-rule: evenodd;"/>
+			<text x="386.4995" y="35.0" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(9%,56%,63%); stroke:none;" transform="translate(0,70) scale(1,-1)">Tool Runs</text>
+			<text x="376.8848" y="20.0" style="font-family: Helvetica; font-size: 7.2px;fill: rgb(49%,72%,76%); stroke:none;" transform="translate(0,40) scale(1,-1)">no check, no record</text>
+		</g>
+	</g>
+</svg>
